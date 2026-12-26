@@ -12,9 +12,13 @@ We store Weight's and Biases in Read-Only Memory(ROM) bc once the model is fully
 Input X is is stored in Random Acess Memory (RAM) bc it is constantly changing (Loaded at Runtime).
 */
 
-module nueron #(parameter weight_width = 8
-                parameter bias_width =   1) (
-    ports
-);
+module nueron #(parameter X_MEM = "X_MEM.hex",
+                parameter W_MEM = "W_MEM.hex",
+                parameter B_MEM = "B_MEM.hex") (
+                input clk,
+                input rst,
+                input P1, P2, P3, P4, P5,
+                output signed [31:0] Y
+                );
     
 endmodule
